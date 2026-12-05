@@ -14,5 +14,4 @@ for temp in tempareture:
     llm = ChatOllama(model=model_name )
 
     response = llm.invoke(messages)
-
-    print(response.content)
+    print(f"Temperature {temp}: {response.content}")
