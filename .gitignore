@@ -1,4 +1,5 @@
 # Environment variables
+venv/
+venv312/
 .env
-.env.*
-!.env.example
+__pycache__/
