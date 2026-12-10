@@ -3,3 +3,7 @@ venv/
 venv312/
 .env
 __pycache__/
+chroma_db/
+embedding/
+embeddings/
+*.sqlite3

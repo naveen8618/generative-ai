@@ -10,7 +10,7 @@
 # print(chunks)
 
 from langchain_text_splitters import RecursiveCharacterTextSplitter
-from langchain_unstructured import UnstructuredLoader
+from langchain_unstructured import UnstructuredLoader 
 
 loader = UnstructuredLoader(file_path="kaveri-hospital-handbook.pdf")
 
@@ -21,3 +21,4 @@ splitter = RecursiveCharacterTextSplitter(chunk_size=25, chunk_overlap=15)
 chunks = splitter.split_documents(docs)
 
 print(len(chunks))
+print(chunks[0:5])
